@@ -1,0 +1,4 @@
+node_modules/
+results/
+.beat-data/
+*.log
